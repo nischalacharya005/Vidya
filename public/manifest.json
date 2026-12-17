@@ -1,0 +1,37 @@
+{
+  "id": "com.nischalacharya.vidya.gk",
+  "name": "vidya_offline_GK",
+  "short_name": "vidya",
+  "description": "An offline app to test and enhance yourgeneral knowledge in the varities of sector.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "dir": "ltr",
+  "lang": "en",
+  "categories": [
+    "education",
+    "entertainment",
+    "games"
+  ],
+  "display_override": [
+    "window-controls-overlay",
+    "browser",
+    "fullscreen"
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+vidya",
+      "url": "/"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://vidya-offline-quiz-knowledge-app.ai.studio/favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "64x64 32x32 16x16"
+    }
+  ]
+}

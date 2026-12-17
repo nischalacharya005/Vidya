@@ -1,0 +1,6 @@
+{
+  "name": "Vidya — Offline Quiz & Knowledge App",
+  "description": "An offline app to test and enhance your general knowledge in the varieties of sectors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
